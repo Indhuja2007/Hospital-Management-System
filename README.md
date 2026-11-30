@@ -28,7 +28,7 @@ UML is the modeling toolkit that you can use to build your diagrams. Use cases a
 
 Stick figures represent actors in the process, and the actor's participation in the system is modeled with a line between the actor and use case.
 
-UML use case diagrams are ideal for:
+### UML use case diagrams are ideal for:
 Representing the goals of system-user interactions
 
 Defining and organizing functional requirements in a system
@@ -37,7 +37,8 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
-Screenshot 2026-08-24 at 9 27 36 PM
+<img width="1632" height="1306" alt="image" src="https://github.com/user-attachments/assets/ecd04925-9f4b-49a7-afa9-9b53833f0ab7" />
+
 ### CLASS DIAGRAM
 The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
 
@@ -51,21 +52,24 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
-Screenshot 2026-08-24 at 9 28 19 PM
+<img width="1640" height="1178" alt="image" src="https://github.com/user-attachments/assets/08b086e6-552d-4387-943d-3bef70ebef42" />
+
 ### COMMUNICATION DIAGRAM:
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
-Screenshot 2026-08-24 at 9 28 55 PM
-PACKAGE DIAGRAM:
+<img width="1662" height="1114" alt="image" src="https://github.com/user-attachments/assets/25808513-6788-404a-b3b4-e3b01a4df9ce" />
+
+### PACKAGE DIAGRAM:
 Package diagrams are structural diagrams used to show the organization and arrangement of various model elements in the form of packages. A package is a grouping of related UML elements, such as diagrams, documents, classes, or even other packages. Each element is nested within the package, which is depicted as a file folder within the diagram, then arranged hierarchically within the diagram. Package diagrams are most commonly used to provide a visual
 
 organization of the layered architecture within any UML classifier, such as a software system.
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
-Screenshot 2026-08-24 at 9 29 21 PM
+<img width="1610" height="1088" alt="image" src="https://github.com/user-attachments/assets/1547b1da-315f-4015-afaf-3e35e43cf14c" />
+
 ### ACTIVITY DIAGRAM:
 The Unified Modeling Language includes several subsets of diagrams, including structure diagrams, interaction diagrants, and behavior diagrams. Activity diagrams, along with use case and state machine diagrams, are considered behavior diagrams because they describe what must happen in the system being modeled.
 
@@ -77,7 +81,8 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-Screenshot 2026-08-24 at 9 31 25 PM
+<img width="1224" height="1550" alt="image" src="https://github.com/user-attachments/assets/0e3e8f35-2cf0-435a-a7b0-1f9be0479a78" />
+
 ### SEQUENCE DIAGRAM
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
@@ -92,6 +97,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
-Screenshot 2026-08-24 at 9 29 52 PM
+<img width="1678" height="1412" alt="image" src="https://github.com/user-attachments/assets/4009a91a-5663-4037-b7ca-2b3fdfe99006" />
+
 ## RESULT
 Thus the project to develop Hospital Management system was developed using Star UML Software is done successfully.
